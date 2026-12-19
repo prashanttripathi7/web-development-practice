@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tip & Bill Split Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calculator">
+    <h2>Tip & Split Calculator</h2>
+
+    <label>Bill Amount (₹)</label>
+    <input type="number" id="bill" placeholder="e.g. 1000">
+
+    <label>Tip Percentage (%)</label>
+    <input type="number" id="tip" placeholder="e.g. 10">
+
+    <label>Number of People</label>
+    <input type="number" id="people" value="1" min="1">
+
+    <button id="calculate-btn">Calculate</button>
+
+    <div class="results">
+      <p>Tip Amount: <span id="tip-amount">₹0.00</span></p>
+      <p>Total Bill: <span id="total-bill">₹0.00</span></p>
+      <p>Per Person: <span id="per-person">₹0.00</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
